@@ -1,5 +1,7 @@
 # DoculA Frontend — Módulo de Diagramas
 
+[English overview and setup](README.en.md)
+
 ## Descrição
 
 Este repositório contém o frontend do Módulo 5 — Diagramas e Documentos Técnicos da plataforma DoculA/DocuIA. A aplicação é a interface visual usada pelo usuário para gerar, visualizar, exportar e acompanhar diagramas técnicos a partir de código-fonte colado manualmente ou de artefatos reais do projeto vindos do Módulo 2 — Upload/Ingestão.
@@ -186,7 +188,7 @@ O usuário pode escolher a opção `Usar arquivos do projeto` no modal de geraç
 Este projeto é um frontend estático. Para rodar localmente com Python:
 
 ```powershell
-python -m http.server 5173
+python -m http.server 5173 --bind 127.0.0.1
 ```
 
 Acesse:
@@ -230,6 +232,8 @@ Não há API key no frontend. Tokens reais não devem ser fixados no código.
 
 ## Exportação
 
+Use código fictício nas demonstrações. A prévia remota e as exportações de imagem podem enviar o texto do diagrama ao servidor público do PlantUML. A codificação na URL não torna o conteúdo confidencial.
+
 - `.puml`: baixa o texto PlantUML.
 - `.png`: usa renderização via PlantUML Server.
 - `.svg`: usa renderização via PlantUML Server.
@@ -264,7 +268,9 @@ Histórico:
 - `v0.4.1` - Busca em artefatos do projeto.
 - `v1.0.0` - Versão final do Frontend para entrega do Módulo 5.
 
-## Status atual
+## Registro da entrega acadêmica
+
+Este registro descreve o ambiente na entrega do módulo. A disponibilidade atual dos serviços externos depende de configuração e de acesso autorizado.
 
 ```txt
 Frontend online
